@@ -130,8 +130,10 @@ Hard rejects have to be written into the spec on purpose. Every failed check say
 
 `results.json` includes a **fingerprint**: a hash of the spec, the tool version and every verdict. A vendor and a
 buyer who run the same spec and tool version on the same data get the same fingerprint, so they can confirm they
-agree without sending footage to each other. We tested this on 20 real 1080p clips. Native Windows and the offline
-Linux container produced the same fingerprint, with identical check values on every clip.
+agree without sending footage to each other. The spec is hashed as exact text, so even an added comment changes the
+fingerprint: both sides need the same spec file, not just the same settings. We tested this on 20 real 1080p clips.
+Native Windows and the offline Linux container produced the same fingerprint, with identical check values on every
+clip.
 
 On a different machine too: a GitHub-hosted Linux server (AMD EPYC) checked the 4-clip demo delivery and the full
 hour (20 clips), with inputs confirmed byte-for-byte by SHA-256. Both got the same fingerprint as the laptop, with
@@ -211,7 +213,7 @@ The container has no network access, runs as a non-root user, and reads the clip
 
 **Two-party demo:** `powershell -ExecutionPolicy Bypass -File tools\demo_two_party.ps1` checks the same 4 clips at
 the same time in two places: the offline container (the vendor's side) and a native install (the buyer's side). Then
-it compares the results. On a laptop it takes about 2 minutes. Both sides get fingerprint `e20e8648aea80d79`, with 3
+it compares the results. On a laptop it takes about 2 minutes. Both sides get fingerprint `138f48dbcfa66d2d`, with 3
 clips passed and 1 flagged. If rdq and the planted SO-100 copy are present, it then repairs that copy from rdq's
 findings.
 

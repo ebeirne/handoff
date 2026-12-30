@@ -9,7 +9,8 @@
   },
   "hand_model_sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
   "spec": "handoff/example_spec.yaml",
-  "fingerprint": "e20e8648aea80d7928cac85cc8f21f5e11f24f1909dc62389853834941dc59da",
+  "fingerprint_note": "The spec file gained four comment lines on Oct 31, 2026. The fingerprint covers the spec's exact text, so it changed; every verdict and check value below is the original laptop recording. Fingerprint updated Dec 30, 2026.",
+  "fingerprint": "138f48dbcfa66d2dc3c5979ad11dd8b6d1c3a933883e83530c64ae122730692c",
   "verdicts": {
     "factory051_worker001_00000.mp4": "pass",
     "factory051_worker001_00026.mp4": "pass",
