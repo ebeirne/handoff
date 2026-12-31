@@ -82,4 +82,4 @@ If you collect or buy robot data and
 throw part of it away, we'd like to run Handoff on one raw, unfiltered batch, on your machines, and measure how much
 of the discard it catches early or repairs. The first three pilots are free.
 
-Ethan Beirne, New York ([LinkedIn](https://www.linkedin.com/in/ethanbeirne/)). I'm looking for a robot-learning co-founder: if this is your problem too, get in touch there or open an issue.
+Ethan Beirne, New York ([LinkedIn](https://www.linkedin.com/in/ethanbeirne/)). If this is your problem too, get in touch there or open an issue.
